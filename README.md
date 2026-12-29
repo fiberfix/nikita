@@ -15,4 +15,6 @@
 
 המאגר הזה מכיל רק את קובץ ההתקנה והעדכונים.
 
+בזמן ההתקנה יורדות מ-PyPI שתי ספריות לשיחות, ברישיון LGPL-3. הן לא כלולות בקובץ ההתקנה: [ntgcalls 3.0.7](https://github.com/pytgcalls/ntgcalls) ו-[py-tgcalls 3.0.1](https://github.com/pytgcalls/pytgcalls).
+
 </div>
